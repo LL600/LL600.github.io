@@ -6,10 +6,10 @@
 
 export const site = {
   // Shown in the header, footer, and browser tab
-  name: "Your Name",
+  name: "Leif Lomo",
 
   // The big line on the home page. One sentence about what you make.
-  tagline: "An artist making things worth looking at.",
+  tagline: "a new media artist focused on creating interactive experiences and programed visuals.",
 
   // A short paragraph under the tagline
   intro:
