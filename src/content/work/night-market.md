@@ -6,25 +6,26 @@
 #  The filename (night-market.md) becomes the web address: /work/night-market
 #  Lines starting with # are notes. They don't show up on the site.
 # ─────────────────────────────────────────────────────────────
-title: Night Market
-description: A series of three posters for a neighborhood night market.   # one sentence, shown on the card
-category: Print design      # a short label, e.g. Photography, Short film, Installation
-date: 2025-09-12            # year-month-day. Newest projects are listed first.
-role: Designer, illustrator # optional
+title: Infestation on Norlin
+description: Projection mapping on CU's Norlin Library   # one sentence, shown on the card
+category: Projection      # a short label, e.g. Photography, Short film, Installation
+date: 2026-09-20            # year-month-day. Newest projects are listed first.
+# role: Designer # optional
 
-cover: ../../assets/work/night-market-cover.jpg   # the picture on the card and at the top of the page
+cover: ../../assets/work/Norlin_Slime.png   # the picture on the card and at the top of the page
 coverAlt: Overlapping red and orange circles on a deep blue background, with a small pale moon at upper right.
+video: https://www.youtube.com/embed/NP_jsbASKcU?si=EIj5SCFme69BSdJI
 
 gallery:                    # more pictures, shown below the text. Add as many as you like.
-  - image: ../../assets/work/night-market-poster-01.jpg
-    alt: A grid of colored rectangles on navy, with a large cream circle.
-    caption: Poster 1 — the announcement.
-  - image: ../../assets/work/night-market-poster-02.jpg
-    alt: A row of five tall arches in orange, teal, and red.
-    caption: Poster 2 — the vendors.
-  - image: ../../assets/work/night-market-poster-03.jpg
+  - image: ../../assets/work/Lomo_Norlin_Slime_Render_SS1
+    alt: Red and blue lines resembeling slime moving.
+    #caption: Poster 1 — the announcement.
+  - image: ../../assets/work/Lomo_Norlin_Slime_Render_SS2
+    alt: Red and blue lines resembeling slime moving.
+    #caption: Poster 2 — the vendors.
+  - image: ../../assets/work/Lomo_Norlin_Infestation_Drone
     alt: Diagonal stripes in warm colors with a pale moon above.
-    caption: Poster 3 — the last night.
+    #caption: Poster 3 — the last night.
 
 links:                      # optional. Delete this block if you have no links.
   - label: Event website
