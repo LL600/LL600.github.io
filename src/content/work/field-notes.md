@@ -4,11 +4,11 @@
 # or YouTube (https://www.youtube.com/embed/CODE), not the normal watch link.
 # The video replaces the cover at the top of the page; the cover is still
 # used for the card on the home page.
-title: Field Notes
-description: A short film about walking the same route every morning for a year.
-category: Short film
-date: 2024-11-02
-role: Director, editor
+title: Infestation of Fisher Tower  
+description: Projection mapping on the Daniles and Fisher tower in collaboration with Night Lights Denver
+category: Projection
+date: 2026-12-1 to 12-30
+# role: Director, editor
 
 cover: ../../assets/work/field-notes-cover.jpg
 coverAlt: Rolling green and tan hills layered in front of a pale sun.
