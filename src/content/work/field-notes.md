@@ -7,7 +7,7 @@
 title: Infestation of Fisher Tower  
 description: Projection mapping on the Daniles and Fisher tower in collaboration with Night Lights Denver
 category: Projection
-date: 2026-12-1 to 12-30
+date: 2026-12-01
 # role: Director, editor
 
 cover: ../../assets/work/field-notes-cover.jpg
