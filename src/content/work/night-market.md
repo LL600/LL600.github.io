@@ -17,13 +17,13 @@ coverAlt: Overlapping red and orange circles on a deep blue background, with a s
 video: https://www.youtube.com/embed/NP_jsbASKcU?si=EIj5SCFme69BSdJI
 
 gallery:                    # more pictures, shown below the text. Add as many as you like.
-  - image: ../../assets/work/Lomo_Norlin_Slime_Render_SS1
+  - image: ../../assets/work/Lomo_Norlin_Slime_Render_SS1.png
     alt: Red and blue lines resembeling slime moving.
     #caption: Poster 1 — the announcement.
-  - image: ../../assets/work/Lomo_Norlin_Slime_Render_SS2
+  - image: ../../assets/work/Lomo_Norlin_Slime_Render_SS2.png
     alt: Red and blue lines resembeling slime moving.
     #caption: Poster 2 — the vendors.
-  - image: ../../assets/work/Lomo_Norlin_Infestation_Drone
+  - image: ../../assets/work/Lomo_Norlin_Infestation_Drone.png
     alt: Diagonal stripes in warm colors with a pale moon above.
     #caption: Poster 3 — the last night.
 
